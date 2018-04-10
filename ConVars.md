@@ -1,0 +1,24 @@
+ConVars are made to dynamically change the settings of the server:
+So you should add these ConVars (with modified names!) to your custom roles addon
+
+# ConVars
+
+### CreateClientConVar("ttt_avoid_serialkiller", "0", true, true) (Client)
+should be "ttt_avoid_" + role_name.
+this is an option for the clients to disable the role (if possible)
+
+### CreateConVar("ttt_serialkiller_pct", "0.13", FCVAR_NOTIFY)
+should be "ttt_" .. name .. "_pct".
+The percentage of being this special role
+
+### CreateConVar("ttt_serialkiller_max", "1")
+should be "ttt_" .. name .. "_max"
+The maximum amount of players that can be this role
+
+### CreateConVar("ttt_serialkiller_min_players", "8")
+should be "ttt_" .. name .. "_min_players"
+The minimum amount of players until the role can be selected
+
+### CreateConVar("ttt_sk_credits_starting", "6")
+should be "ttt_" .. abbr .. "_credits_starting".
+This is just necessary if the custom role can access the [C] shop (toggled by the ROLES-parameter "shop")
