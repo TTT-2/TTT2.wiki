@@ -11,7 +11,7 @@ You should add custom roles ONLY in this hook (via AddCustomRole(ROLE) function)
 ### TTT2_FinishedSync(bool: first)
 bool: first +++ This indicates whether it is the first initialization of the ROLES list for the clients (maybe useful for better performance or initializing new data)
 
-This hook is called if the server finished the sync of roles and the client have the updated roles list now.
+This hook will be called if the server finished the sync of roles and the client have the updated roles list now.
 Here you are able in the first instance to access the ROLES table with all the new custom roles.
 
 ***
@@ -19,4 +19,24 @@ Here you are able in the first instance to access the ROLES table with all the n
 ### TTT2_SpecialRoleFilter(Entity: ply)
 Entity: ply +++ This is the player that MAYBE shall receive the new role filtering (ply COULD BE NIL !)
 
-This hook is called if the server tries to do special role filtering in network messaging for a custom role. This will be enabled with the ROLES-parameter "specialRoleFilter"!
+This hook will be called if the server tries to do special role filtering in network messaging for a custom role. This will be enabled with the ROLES-parameter "specialRoleFilter"!
+
+***
+
+### TTT2_PreWinChecker(): WIN: win, ROLE: role
+RETURNS:
+WIN: win +++ The win condition. If a role should win, use WIN_ROLE
+ROLE: role +++ The role that should win, ignore it if there is no WIN_ROLE 
+
+This hook will be called before the server checks the win state. That means it is before the "TTTCheckForWin" hook.
+Useful if you want to inject fast checks.
+
+***
+
+### TTT2_TellTraitors() [DEPRECATED]
+This hook will be called if the server will tell the traitors about other traitors.
+
+***
+
+### TTT2_RoleTypeSet()
+This hook will be called if the server has set the roles of each client. Useful if you want to add special equipment or something else!
