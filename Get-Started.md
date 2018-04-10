@@ -1,6 +1,6 @@
 Here is the main template of a role:
 
-(shared.lua of Survivalist role [https://github.com/Alf21/ttt2-role_surv/blob/master/gamemodes/terrortown/entities/entities/survivalist/shared.lua])
+(shared.lua of [Survivalist Role](https://github.com/Alf21/ttt2-role_surv/blob/master/gamemodes/terrortown/entities/entities/survivalist/shared.lua))
 
 ````lua
 AddCSLuaFile()
