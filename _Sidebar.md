@@ -1,5 +1,5 @@
 1. [Home](https://github.com/Alf21/TTT2/wiki)
-2. [Get Started](https://github.com/Alf21/TTT2/wiki/Get-Started)
+**2. [Get Started](https://github.com/Alf21/TTT2/wiki/Get-Started)**
 3. [ROLES](https://github.com/Alf21/TTT2/wiki/ROLES)
 4. [Hooks](https://github.com/Alf21/TTT2/wiki/Hooks)
 5. [Functions](https://github.com/Alf21/TTT2/wiki/Functions)
