@@ -1,4 +1,4 @@
-Here is the main template of a role:
+Here is the main template for a role:
 
 (shared.lua of [Survivalist Role](https://github.com/Alf21/ttt2-role_surv/blob/master/gamemodes/terrortown/entities/entities/survivalist/shared.lua))
 
@@ -13,10 +13,10 @@ end
 
 -- if sync of roles has finished
 hook.Add("TTT2_FinishedSync", "SurvInitT", function(first)
-	if CLIENT and first then -- just on client and first init !
+	if CLIENT and first then -- just on the client and first init!
 
 		-- setup here is not necessary but if you want to access the role data, you need to start here
-		-- setup basic translation !
+		-- setup basic translation!
 		LANG.AddToLanguage("English", ROLES.SURVIVALIST.name, "Survivalist")
 		LANG.AddToLanguage("English", "info_popup_" .. ROLES.SURVIVALIST.name, 
             [[You are a Survivalist! 
@@ -75,16 +75,16 @@ if SERVER then
 				team = TEAM_INNO, -- the team name: roles with same team name are working together
 				moreThanOne = true, -- this should always be false
 				defaultEquipment = SPECIAL_EQUIPMENT, -- here you can set up your own default equipment
-                radarColor = Color(150, 150, 150), -- color if someone is using the radar
-                surviveBonus = 0, -- bonus multiplier for every survive while another player was killed
-                scoreKillsMultiplier = 1, -- multiplier for kill of player of another team
-                scoreTeamKillsMultiplier = -8 -- multiplier for teamkill
+				radarColor = Color(150, 150, 150), -- color if someone is using the radar
+				surviveBonus = 0, -- bonus multiplier for every survive while another player was killed
+				scoreKillsMultiplier = 1, -- multiplier for kill of player of another team
+				scoreTeamKillsMultiplier = -8 -- multiplier for teamkill
 			})
 		end
 	end)
     
-    -- nothing special, just a inno that is able to access the [C] shop
+    -- nothing special, just an innocent that is able to access the [C] shop
 end
 ````
 
-## DON'T forget to rename the hooks if you Copy&Paste !
+## DON'T forget to rename the hooks if you Copy&Paste!
