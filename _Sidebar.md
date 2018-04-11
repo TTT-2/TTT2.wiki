@@ -5,3 +5,4 @@
 5. [Functions](https://github.com/Alf21/TTT2/wiki/Functions)
 6. [ConVars](https://github.com/Alf21/TTT2/wiki/ConVars)
 7. [Commands](https://github.com/Alf21/TTT2/wiki/Commands)
+8. [Language](https://github.com/Alf21/TTT2/wiki/Language)
