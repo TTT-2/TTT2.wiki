@@ -4,53 +4,128 @@ The name / key of a custom roles table should be unique
 
 # Parameters
 
-### color = Color()
+````lua
+color = Color()
+````
+
 The main color of the custom role
 
-### dkcolor = Color()
+***
+
+````lua
+dkcolor = Color()
+````
+
 The dark color of the custom role
 
-### bgcolor = Color()
+***
+
+````lua
+bgcolor = Color()
+````
+
 The background color of the custom role
 
-### name = string
+***
+
+````lua
+name = string
+````
+
 just a unique name for the script to determine
 
-### printName = string
+***
+
+````lua
+printName = string
+````
+
 The text that is printed to the player, e.g. in role alert
 
-### abbr = string
+***
+
+````lua
+abbr = string
+````
+
 abbreviation
 
-### shop = bool
+***
+
+````lua
+shop = bool
+````
+
 can the role access the [C] shop ?
 
-### team = string 
+***
+
+````lua
+team = string 
+````
+
 the team name: roles with same team name are working together
 
-### moreThanOne = bool
-this should always be false
+***
 
-### defaultEquipment = EQUIPMENT_TABLE
+````lua
+defaultEquipment = EQUIPMENT_TABLE
+````
+
 here you can set up your own default equipment
 
-### visibleForTraitors = bool
+***
+
+````lua
+visibleForTraitors = bool
+````
+
 other traitors can see this role / sync them with traitors / not necessary if role is in TEAM_TRAITOR
 
-### surviveBonus = number
+***
+
+````lua
+surviveBonus = number
+````
+
 bonus multiplier for every survive while another player was killed
 
-### scoreKillsMultiplier = number 
+***
+
+````lua
+scoreKillsMultiplier = number 
+````
+
 multiplier for kill of player of another team
 
-### scoreTeamKillsMultiplier = number 
+***
+
+````lua
+scoreTeamKillsMultiplier = number 
+````
+
 multiplier for teamkill
 
-### preventWin = bool
+***
+
+````lua
+preventWin = bool
+````
+
 set true if role can't win (maybe because of own / special win conditions)
 
-### specialRoleFilter = bool
+***
+
+````lua
+specialRoleFilter = bool
+````
+
 enables special role filtering hook: 'TTT2_SpecialRoleFilter'; be careful: this role will be excepted from receiving every role as innocent
 
-### radarColor = Color()
+***
+
+````lua
+radarColor = Color()
+````
+
 color if someone is using the radar
