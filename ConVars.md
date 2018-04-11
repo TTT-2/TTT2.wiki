@@ -5,7 +5,8 @@ So you should add these ConVars (with modified names!) to your custom roles addo
 
 ### CreateClientConVar("ttt_avoid_serialkiller", "0", true, true) (Client)
 should be "ttt_avoid_" + role_name.
-this is an option for the clients to disable the role (if possible)
+This is an option for the clients to disable the role (if possible)
+#### This will be automatically initialized by setting "togglable = true" in "AddCustomRole"
 
 ### CreateConVar("ttt_serialkiller_pct", "0.13", FCVAR_NOTIFY)
 should be "ttt_" .. name .. "_pct".
