@@ -22,10 +22,10 @@ AddCustomRole("SURVIVALIST", { -- first param is access for ROLES array => ROLES
 	shop = true, -- can the role access the [C] shop ? -> credits should be set
 	team = TEAM_INNO, -- the team name: roles with same team name are working together
 	defaultEquipment = SPECIAL_EQUIPMENT, -- here you can set up your own default equipment
-    radarColor = Color(150, 150, 150), -- color if someone is using the radar
-    surviveBonus = 0, -- bonus multiplier for every survive while another player was killed
-    scoreKillsMultiplier = 1, -- multiplier for kill of player of another team
-    scoreTeamKillsMultiplier = -8 -- multiplier for teamkill
+	radarColor = Color(150, 150, 150), -- color if someone is using the radar
+	surviveBonus = 0, -- bonus multiplier for every survive while another player was killed
+	scoreKillsMultiplier = 1, -- multiplier for kill of player of another team
+	scoreTeamKillsMultiplier = -8 -- multiplier for teamkill
 }, {
     pct = 0.13, -- necessary: percentage of getting this role selected (per player)
     maximum = 2, -- maximum amount of roles in a round
