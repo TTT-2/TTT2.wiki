@@ -4,7 +4,7 @@ There are some custom hooks to improve the performance of TTT2 and make things p
 
 ### TTT2_RoleInit() [SERVER]
 This hook is called if the server is ready to receive new custom roles.
-You should add custom roles ONLY in this hook (via AddCustomRole(ROLE) function)!
+In an instance, custom roles are ONLY added to this hook (via/in AddCustomRole(ROLE_NAME, ROLE_TABLE, CVARData_TABLE) function)!
 
 ***
 
