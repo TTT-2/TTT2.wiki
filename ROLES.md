@@ -56,7 +56,7 @@ abbreviation
 shop = bool
 ````
 
-can the role access the [C] shop ?
+can the role access the [C] shop?
 
 ***
 
@@ -66,6 +66,8 @@ team = string
 
 the team name: roles with same team name are working together
 
+You can use **TEAM_INNO**, **TEAM_TRAITOR** or any other string identifier
+
 ***
 
 ````lua
@@ -73,6 +75,8 @@ defaultEquipment = EQUIPMENT_TABLE
 ````
 
 here you can set up your own default equipment
+
+You can use **INNO_EQUIPMENT**, **TRAITOR_EQUIPMENT**, **SPECIAL_EQUIPMENT** or your own equipment table (containing string name of equipment)
 
 ***
 
@@ -104,7 +108,7 @@ multiplier for kill of player of another team
 scoreTeamKillsMultiplier = number 
 ````
 
-multiplier for teamkill
+multiplier for teamkill (should be negative)
 
 ***
 
