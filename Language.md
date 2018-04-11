@@ -12,7 +12,7 @@ LANG.AddToLanguage([LANGUAGE_NAME], [KEYWORD], [TEXT])
 * **KEYWORD**: The keyword that should be replaced. Available keywords are in the next section!
 * **TEXT**: The text that shall replace the keyword
 
-In addition to that, this should only be called for CLIENTs and on the first call of the "TTT2_FinishedSync" hook!
+In addition to that, this should only be called for **CLIENT**s and on the **first** call of the "**TTT2_FinishedSync**" hook!
 
 ***
 
