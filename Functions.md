@@ -6,8 +6,11 @@ There are new functions to easily handle the new custom roles.
 
 ### AddCustomRole(ROLE_NAME, ROLE_TABLE, CVARData_TABLE): number (ROLE_INDEX)
 ROLE_NAME: the name of the custom role
+
 ROLE_TABLE: the role data of the custom role (see [ROLES](https://github.com/Alf21/TTT2/wiki/ROLES))
+
 CVARData_TABLE: the data for automatically create CVARs:
+
 ````lua
 CVARData_TABLE = {
     pct = 0.13, -- necessary: percentage of getting this role selected (per player)
@@ -21,7 +24,7 @@ CVARData_TABLE = {
 
 RETURNS: number +++ This function returns the index of the inserted custom role
 
-This function should only be used/called in the "TTT2_RoleInit" hook to prevent issues!
+This function should never be used/called just for SERVER or CLIENT (keep it outside)!
 With the help of this method, you can add custom roles simply!
 
 ### Player:HasTeamRole(ROLE_TEAM): bool
