@@ -58,6 +58,12 @@ LANG.AddToLanguage("English", "search_role_" .. ROLES.CLAIRVOYANT.abbr, "This pe
 ***
 
 ````lua
+LANG.AddToLanguage("English", "ev_win_" .. ROLES.CLAIRVOYANT.abbr, "The enlightened Clairvoyant won the round!")
+````
+
+***
+
+````lua
 -- optional for toggling whether a player can avoid the role
 LANG.AddToLanguage("English", "set_avoid_" .. ROLES.CLAIRVOYANT.abbr, "Avoid being selected as Clairvoyant!")
 ````
@@ -65,6 +71,7 @@ LANG.AddToLanguage("English", "set_avoid_" .. ROLES.CLAIRVOYANT.abbr, "Avoid bei
 ***
 
 ````lua
+-- optional for toggling whether a player can avoid the role
 LANG.AddToLanguage("English", "set_avoid_" .. ROLES.CLAIRVOYANT.abbr .. "_tip", 
     [[Enable this to ask the server not to select you as Clairvoyant if possible. Does not mean you are Traitor more often.]])
 ````
