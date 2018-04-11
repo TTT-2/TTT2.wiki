@@ -4,7 +4,21 @@ There are new functions to easily handle the new custom roles.
 
 ## Shared
 
-### AddCustomRole(ROLE_TABLE): number (ROLE_INDEX)
+### AddCustomRole(ROLE_NAME, ROLE_TABLE, CVARData_TABLE): number (ROLE_INDEX)
+ROLE_NAME: the name of the custom role
+ROLE_TABLE: the role data of the custom role (see [ROLES](https://github.com/Alf21/TTT2/wiki/ROLES))
+CVARData_TABLE: the data for automatically create CVARs:
+````lua
+CVARData_TABLE = {
+    pct = 0.13, -- necessary: percentage of getting this role selected (per player)
+    maximum = 2, -- necessary: maximum amount of roles in a round
+    minPlayers = 8, -- necessary: minimum amount of players until this role is able to get selected
+    togglable = true, -- option to toggle a role for a client if possible (F1 menu)
+    credits = 2 -- the starting credits of a specific role
+}
+````
+
+
 RETURNS: number +++ This function returns the index of the inserted custom role
 
 This function should only be used/called in the "TTT2_RoleInit" hook to prevent issues!
