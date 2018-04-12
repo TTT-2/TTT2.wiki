@@ -38,5 +38,7 @@ This hook will be called if the server will tell the traitors about other traito
 
 ***
 
-### TTT2_RoleTypeSet() [SERVER]
+### TTT2_RoleTypeSet(PLAYER: ply) [SERVER]
+PLAYER: ply ++ the player object
+
 This hook will be called if the server has set the roles of each client. Useful if you want to add special equipment or something else!
