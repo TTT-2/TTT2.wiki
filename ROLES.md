@@ -1,6 +1,6 @@
 ROLES is the main table of custom roles. You can easily access it by writing "ROLES".
 
-The name / key of a custom roles table should be unique
+The name/key of a custom roles table should be unique
 
 # Parameters
 
@@ -8,7 +8,7 @@ The name / key of a custom roles table should be unique
 color = Color()
 ````
 
-The main color of the custom role
+The main colour of the custom role
 
 ***
 
@@ -16,7 +16,7 @@ The main color of the custom role
 dkcolor = Color()
 ````
 
-The dark color of the custom role
+The dark colour of the custom role
 
 ***
 
@@ -24,7 +24,7 @@ The dark color of the custom role
 bgcolor = Color()
 ````
 
-The background color of the custom role
+The background colour of the custom role
 
 ***
 
@@ -84,7 +84,7 @@ You can use **INNO_EQUIPMENT**, **TRAITOR_EQUIPMENT**, **SPECIAL_EQUIPMENT** or 
 visibleForTraitors = bool
 ````
 
-other traitors can see this role / sync them with traitors / not necessary if role is in TEAM_TRAITOR
+other traitors can see this role / sync them with traitors / not necessary if the role is in TEAM_TRAITOR
 
 ***
 
@@ -100,7 +100,7 @@ bonus multiplier for every survive while another player was killed
 scoreKillsMultiplier = number 
 ````
 
-multiplier for kill of player of another team
+the multiplier for the kill of player of another team
 
 ***
 
@@ -108,7 +108,7 @@ multiplier for kill of player of another team
 scoreTeamKillsMultiplier = number 
 ````
 
-multiplier for teamkill (should be negative)
+the multiplier for teamkilling (should be negative)
 
 ***
 
@@ -116,7 +116,7 @@ multiplier for teamkill (should be negative)
 preventWin = bool
 ````
 
-set true if role can't win (maybe because of own / special win conditions)
+set true if role can't win (maybe because of own/special win conditions)
 
 ***
 
@@ -132,4 +132,12 @@ enables special role filtering hook: 'TTT2_SpecialRoleFilter'; be careful: this 
 radarColor = Color()
 ````
 
-color if someone is using the radar
+colour if someone is using the radar
+
+***
+
+````lua
+showOnConfirm = bool
+````
+
+show role for every player on death
