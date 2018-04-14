@@ -16,4 +16,4 @@ This command will force a custom role for the player (CHEAT!)
 ***
 
 ### weaponshop
-This command opens KingNJennsons traitor shop adder. It's used to add equipment to custom roles shop.
+This command opens KingsNJenssons traitor shop adder. It's used to add equipment to custom roles shop.
