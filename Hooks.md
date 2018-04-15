@@ -8,6 +8,16 @@ In an instance, custom roles are ONLY added to this hook (via/in AddCustomRole(R
 
 ***
 
+### TTT2_PreRoleInit() [SERVER]
+This hook is called before TTT2_RoleInit()!
+
+***
+
+### TTT2_PostRoleInit() [SERVER]
+This hook is called after TTT2_RoleInit()!
+
+***
+
 ### TTT2_FinishedSync(bool: first) [SHARED]
 bool: first +++ This indicates whether it is the first initialization of the ROLES list for the clients (maybe useful for better performance or initializing new data)
 
