@@ -141,3 +141,11 @@ showOnConfirm = bool
 ````
 
 show role for every player on death
+
+***
+
+````lua
+random = number [0-100]
+````
+
+defines the randomness of getting this role selecting in a round (should be between 1 and 99 to make sense)
