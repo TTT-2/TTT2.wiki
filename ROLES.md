@@ -32,7 +32,7 @@ The background colour of the custom role
 name = string
 ````
 
-just a unique name for the script to determine
+just a constant unique name for the script to determine. This will never change!
 
 ***
 
