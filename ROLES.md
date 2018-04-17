@@ -148,4 +148,6 @@ show role for every player on death
 random = number [0-100]
 ````
 
-defines the randomness of getting this role selecting in a round (should be between 1 and 99 to make sense)
+defines the randomness of getting this role selecting in a round (should be between 1 and 99 to make sense).
+
+Set the number to 0 (< 1) or 100 (> 99) to disable this feature for your role. Or just leave it blank ;)
