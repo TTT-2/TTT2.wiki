@@ -161,3 +161,17 @@ networkRoles = ROLE_NAMES[TABLE]
 The ROLE_NAMES should be a table that just contains roles that shall get synced with this custom role.
 
 This is an easy way to do special networking/role-filtering without the "specialRoleFilter" method
+
+BUT this should only be used in this way:
+
+````lua
+hook.Add("TTT2_FinishedSync", "CustomRInitT", function(first)
+    -- add a easy role filtering to receive all jesters
+    -- but just do it, when the role was created, then update it with recommended function
+    UpdateCustomRole("SERIALKILLER", {
+        networkRoles = {
+            ROLES["JESTER"]
+        }
+    })
+end)
+````
