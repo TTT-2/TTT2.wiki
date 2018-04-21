@@ -64,6 +64,12 @@ LANG.AddToLanguage("English", "ev_win_" .. ROLES.CLAIRVOYANT.abbr, "The enlighte
 ***
 
 ````lua
+LANG.AddToLanguage("English", "target_" .. ROLES.CLAIRVOYANT.name, "Clairvoyant!")
+````
+
+***
+
+````lua
 -- optional for toggling whether a player can avoid the role
 LANG.AddToLanguage("English", "set_avoid_" .. ROLES.CLAIRVOYANT.abbr, "Avoid being selected as Clairvoyant!")
 ````
