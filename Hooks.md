@@ -52,3 +52,39 @@ This hook will be called if the server will tell the traitors about other traito
 PLAYER: ply ++ the player object
 
 This hook will be called if the server has set the roles of each client. Useful if you want to add special equipment or something else!
+
+***
+
+### TTT2_GetIconRoleIndex [CLIENT]
+
+Need to return nothing or ROLE_INDEX!
+
+***
+
+### TTT2_SearchRoleMaterialString [CLIENT]
+
+Need to return nothing or ROLE_ABBR!
+
+***
+
+### TTT2_SearchBodyString [SHARED]
+
+Need to return nothing or ROLE_ABBR!
+
+***
+
+### TTT2_CanTransferToPlayer(target) [CLIENT]
+
+Need to return nothing or bool!
+
+***
+
+### TTT2_ScoringGettingRole(steamid) [SERVER]
+
+Need to return nothing or ROLE_INDEX!
+
+***
+
+### TTT2_SendFullStateUpdate [SERVER]
+
+This hook is called on SendFullStateUpdate (to do custom networking).
