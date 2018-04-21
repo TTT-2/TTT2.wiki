@@ -68,3 +68,13 @@ CreateConVar("ttt_newroles_enabled", "1") [SHARED]
 ````
 
 This toggles all custom roles (activate / deactivate)
+
+***
+
+````lua
+CreateConVar("ttt_serialkiller_random", "20") [SHARED]
+````
+
+should be "ttt_" .. name .. "_enabled".
+This sets the randomizer of getting this role in a round.
+#### This will be automatically initialized
