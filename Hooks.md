@@ -59,17 +59,26 @@ This hook will be called if the server has set the roles of each client. Useful 
 
 Need to return nothing or ROLE_INDEX!
 
+With this hook, you can change the icon of a dead player in the searching menu. Just return another ROLE_INDEX.
+-- TODO more information
+
 ***
 
 ### TTT2_SearchRoleMaterialString [CLIENT]
 
 Need to return nothing or ROLE_ABBR!
 
+With this hook, you can change the icon of a dead player in the searching menu. Just return another ROLE_INDEX.
+-- TODO more information
+
 ***
 
-### TTT2_SearchBodyString [SHARED]
+### TTT2_SearchBodyString(player) [SHARED]
 
 Need to return nothing or ROLE_ABBR!
+
+With this hook, you can change the icon of a dead player in the searching menu. Just return another ROLE_INDEX.
+-- TODO more information
 
 ***
 
@@ -77,11 +86,15 @@ Need to return nothing or ROLE_ABBR!
 
 Need to return nothing or bool!
 
+With this hook, you can enable/disable whether a player is able to transfer credits to another player.
+
 ***
 
 ### TTT2_ScoringGettingRole(steamid) [SERVER]
 
 Need to return nothing or ROLE_INDEX!
+
+With this hook, you can modify the role that should be used to calculate the score.
 
 ***
 
