@@ -155,6 +155,14 @@ Set the number to 0 (< 1) or 100 (> 99) to disable this feature for your role. O
 ***
 
 ````lua
+notSelectable = bool
+````
+
+toggle whether a role can be selected or forced
+
+***
+
+````lua
 networkRoles = ROLE_NAMES[TABLE]
 ````
 
