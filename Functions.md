@@ -34,6 +34,12 @@ ROLE_TABLE: the new/updated role data of the custom role (see [ROLES](https://gi
 
 ***
 
+### Player:UpdateRole(ROLE_INDEX)
+
+This function should be used INSTEAD of Player:SetRole(ROLE_INDEX)!
+
+***
+
 ### Player:HasTeamRole(ROLE_TEAM): bool
 RETURNS: bool
 
@@ -68,6 +74,13 @@ Get the ROLE_TABLE of a custom role with the help of the roles index
 ***
 
 ### GetRoleByName(ROLE_NAME): ROLE_TABLE
+RETURNS: ROLE_TABLE
+
+Get the ROLE_TABLE of a custom role with the help of the roles name
+
+***
+
+### GetRoleByAbbr(ROLE_ABBR)
 RETURNS: ROLE_TABLE
 
 Get the ROLE_TABLE of a custom role with the help of the roles name
