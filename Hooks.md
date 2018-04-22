@@ -18,7 +18,8 @@ This hook is called after TTT2_RoleInit()!
 
 ***
 
-### TTT2_FinishedSync(bool: first) [SHARED]
+### TTT2_FinishedSync(Player: ply, bool: first) [SHARED]
+Player: ply +++ the player that synced the classes
 bool: first +++ This indicates whether it is the first initialization of the ROLES list for the clients (maybe useful for better performance or initializing new data)
 
 This hook will be called if the server finished the sync of roles and the client have the updated roles list now.
