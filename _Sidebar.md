@@ -8,5 +8,4 @@
    - [Hooks](https://github.com/Alf21/TTT2/wiki/Hooks)
    - [Functions](https://github.com/Alf21/TTT2/wiki/Functions)
    - [ConVars](https://github.com/Alf21/TTT2/wiki/ConVars)
-
-8. [Language](https://github.com/Alf21/TTT2/wiki/Language)
+   - [Language](https://github.com/Alf21/TTT2/wiki/Language)
