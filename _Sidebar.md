@@ -10,3 +10,4 @@
    - [Functions](https://github.com/Alf21/TTT2/wiki/functions)
    - [ConVars](https://github.com/Alf21/TTT2/wiki/convars)
    - [Language](https://github.com/Alf21/TTT2/wiki/kanguage)
+4. [HUD](https://github.com/Alf21/TTT2/wiki/hud)
