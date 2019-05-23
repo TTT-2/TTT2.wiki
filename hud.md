@@ -1,1 +1,2 @@
-todo
+- new hud design as a hud addon
+- integrating an addon, using the ttt2 hud system
