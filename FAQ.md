@@ -8,4 +8,4 @@ A: You can't. And you don‘t need it. TTT2 is provided with a lot of more featu
 A: Make sure you have the damagelogs patch installed, this isn't a problem of TTT2, it's based on a GMOD update.
 
 **Q: I want to sprint on shift without activating the team voice chat.**<br>
-A: TTT (and TTT2) uses the  Garrys Mod sprint feature keybind. Switch the sprint bind in Garrys mod from shift to something else. We might add a new bind for the voice chat at a later point, but for now it's the same as in vanilla TTT.
+A: TTT (and TTT2 respectively) uses the  Garrys Mod sprint feature keybind for the voicechat since vanilla TTT has no sprint by default. Switch the sprint bind in Garrys mod from shift to something else to free up this key. We might add a new bind for the voice chat at a later point, but for now it's the same as in vanilla TTT.
