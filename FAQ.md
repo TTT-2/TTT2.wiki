@@ -6,3 +6,6 @@ A: You can't. And you don‘t need it. TTT2 is provided with a lot of more featu
 
 **Q: The round does not start, you idiots! Fix this shit!**<br>
 A: Make sure you have the damagelogs patch installed, this isn't a problem of TTT2, it's based on a GMOD update.
+
+**Q: I want to sprint on shift without activating the team voice chat.**<br>
+A: TTT uses the keybind of the Garrys Mod sprint feature. Switch the sprint bind in Garrys mod frown shift to something else.
