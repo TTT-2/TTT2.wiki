@@ -10,5 +10,5 @@
    - [Hooks](https://github.com/Alf21/TTT2/wiki/hooks)
    - [Functions](https://github.com/Alf21/TTT2/wiki/functions)
    - [ConVars](https://github.com/Alf21/TTT2/wiki/convars)
-   - [Language](https://github.com/Alf21/TTT2/wiki/kanguage)
+   - [Language](https://github.com/Alf21/TTT2/wiki/language)
 4. [HUD](https://github.com/Alf21/TTT2/wiki/hud)
