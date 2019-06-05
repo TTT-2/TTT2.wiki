@@ -6,6 +6,7 @@
    - [Get Started](https://github.com/Alf21/TTT2/wiki/get-started)
    - [Roles](https://github.com/Alf21/TTT2/wiki/roles)
    - [Classes](https://github.com/Alf21/TTT2/wiki/classes)
+   - [HUD: Perks and Status](https://github.com/Alf21/TTT2/wiki/HUD:-Perks-and-Status)
    - [Hooks](https://github.com/Alf21/TTT2/wiki/hooks)
    - [Functions](https://github.com/Alf21/TTT2/wiki/functions)
    - [ConVars](https://github.com/Alf21/TTT2/wiki/convars)
