@@ -12,3 +12,6 @@ A: TTT (and TTT2 respectively) uses the  Garrys Mod sprint feature keybind for t
 
 **Q: I have an error, but it has spammed my console so I can't copy it.**<br>
 A: Please send us your full log. In many cases some errors are caused by previous errors. You can get the full log when you add `-condebug` to the GarrysMod start options in Steam. The log will be saven in `GarrysMod/garrysmod/console.log`. [[source]](https://steamcommunity.com/app/4000/discussions/1/1698293068431221842/)
+
+**Q: The server does not work, there's an error with a 'TipIndex'!**<br>
+A: This problem is caused by damagelogs. There is a fixed version available [here](https://github.com/Alf21/tttdamagelogs). Check out this issue for more information: https://github.com/Alf21/TTT2/issues/331
