@@ -16,6 +16,7 @@ hook.Add("Initialize", "my_addon_ininit", function()
     STATUS:RegisterStatus("unique_identifier", {
         hud = Material("vgui/ttt/PATH.png"),
         type = "bad", -- can be 'good', 'bad' or 'default'
+        DrawInfo = function() return "Info" end -- can be used to draw custom text on top of the status icon
         hud_color = Color() -- should not be used, is set automatically by type
     })
 end)
@@ -25,9 +26,9 @@ From now on the status can be added client and serverside with the same function
 
 ```lua
 STATUS:AddStatus([ply,] id)
-STATUS:AddTimedStatus([ply,] identifier, duration)
+STATUS:AddTimedStatus([ply,] identifier, duration, showDuration)
 STATUS:RemoveStatus([ply,] id)
 ```
-`AddTimedStatus` has the cool feature that the icon is removed automatically after a short time period. Additionally it starts to flash five seconds prior to its removal.
+`AddTimedStatus` has the cool feature that the icon is removed automatically after a short time period. Additionally it starts to flash five seconds prior to its removal. If you want the left duration to be shown on the icon, you can pass "true" as showDuration parameter. This will automatically pass the left time to the DrawInfo callback.
 
 [[Check this addon for an example of the usage]](https://github.com/TheNickSkater/TTT-BearTrap)
