@@ -16,7 +16,7 @@ hook.Add("Initialize", "my_addon_ininit", function()
     STATUS:RegisterStatus("unique_identifier", {
         hud = Material("vgui/ttt/PATH.png"),
         type = "bad", -- can be 'good', 'bad' or 'default'
-        DrawInfo = function() return "Info" end -- can be used to draw custom text on top of the status icon
+        DrawInfo = function() return "Info" end, -- can be used to draw custom text on top of the status icon
         hud_color = Color() -- should not be used, is set automatically by type
     })
 end)
