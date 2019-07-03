@@ -4,9 +4,18 @@
    - [Commands](https://github.com/Alf21/TTT2/wiki/commands)
 3. [Development](https://github.com/Alf21/TTT2/wiki)
    - [Get Started](https://github.com/Alf21/TTT2/wiki/get-started)
-   - [Roles](https://github.com/Alf21/TTT2/wiki/roles)
-   - [Classes](https://github.com/Alf21/TTT2/wiki/classes)
+4. [Roles](https://github.com/Alf21/TTT2/wiki/roles)
+   - Basics
+   - Hooks
+5. [Classes](https://github.com/Alf21/TTT2/wiki/classes)
+   - Basics
+   - Hooks  
+6. Custom HUD Elements
+7. Custom HUD Scheme
+8. MISC
    - [HUD: Perks and Status](https://github.com/Alf21/TTT2/wiki/HUD:-Perks-and-Status)
+
+9. REORDER TODO
    - [HUD: Icons](https://github.com/Alf21/TTT2/wiki/Icons)
    - [Hooks](https://github.com/Alf21/TTT2/wiki/hooks)
    - [Functions](https://github.com/Alf21/TTT2/wiki/functions)
