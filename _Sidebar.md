@@ -12,6 +12,7 @@
    - Hooks  
 6. Custom HUD Elements
 7. [Custom HUD Scheme](https://github.com/Alf21/TTT2/wiki/Custom-HUD-Scheme)
+   - [First Steps](https://github.com/Alf21/TTT2/wiki/First-Steps)
 8. MISC
    - [HUD: Perks and Status](https://github.com/Alf21/TTT2/wiki/HUD:-Perks-and-Status)
 
