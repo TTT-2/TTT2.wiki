@@ -19,7 +19,7 @@ In combination with TTTC, TTT2 supports custom classes, a additional factor that
 ## [Custom HUD Elements]()
 TTT2 makes it really easy for addon developers to create their own HUD elements with all the benefits of TTT2. This topic explains how to use it.
 
-## [Custom HUD Scheme](https://github.com/Alf21/TTT2/wiki/Custom-HUD-Scheme)
+## [Custom HUD Theme](https://github.com/Alf21/TTT2/wiki/Custom-HUD-Theme)
 You can not only create custom elements, you can create new complete designs for the whole interface based on the TTT2 HUD Switcher. It allows on the fly switching between multiple schemes created by different addon developers. Without restarting the server each client can choose their own style!
 
 ## [Misc]()
