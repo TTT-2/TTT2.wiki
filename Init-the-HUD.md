@@ -18,7 +18,7 @@ end
 
 Inside of this element all HUD elements belonging to you custom scheme have to be forced. Keep in mind that you are not forced to implement all HUD elements found in TTT2. You can implement whichever you want, even adding new ones. But it is recommended to implement and force at least the main elements such as `tttinfopanel` and `tttwswitch` since they are always displayed. Some elements needed in the game, such as `tttdrowning`, `tttmstack`, `tttsidebar` etc will use a fallback when not implemented by you.
 
-Additional elements like `tttminiscoreboard` found in `pure_skin` will **not** use a fallback when not implemented by you. If you want to use this feature without adding you own style to it, force the `pure_skin` ones. An example would look like this:
+Additionaly elements like `tttminiscoreboard` found in `pure_skin` will **not** use a fallback when not implemented by you. If you want to use this feature without adding you own style to it, force the `pure_skin` ones. An example would look like this:
 
 ```lua
 function HUD:Initialize()
@@ -38,6 +38,8 @@ function HUD:Initialize()
     BaseClass.Initialize(self)
 end
 ```
+
+Fonts, default color and the path of the preview image are defined in this file as well.
 
 You can check out an example [here](https://github.com/TTT-2/ttt2-octagonal-hud/blob/master/lua/terrortown/gamemode/shared/huds/octagonal/cl_init.lua).
 
