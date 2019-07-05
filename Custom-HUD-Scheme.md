@@ -2,6 +2,8 @@ One of the powerful features of TTT2 is the HUD switcher that allows users to ch
 
 This wiki series can be used alongside the example HUD found in [this repository](https://github.com/TTT-2/ttt2-octagonal-hud).
 
+Additionally you should read through the well commented code of the base element to see which features are available and how to use them. You can find it [here](https://github.com/Alf21/TTT2/blob/master/gamemodes/terrortown/gamemode/shared/hud_elements/base_elements/hud_element_base/cl_init.lua).
+
 ## Chapters
 1. [First Steps](https://github.com/Alf21/TTT2/wiki/First-Steps)
 2. [Hud Init](https://github.com/Alf21/TTT2/wiki/Init-the-HUD)
