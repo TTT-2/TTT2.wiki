@@ -11,7 +11,7 @@
    - Basics
    - Hooks  
 6. Custom HUD Elements
-7. [Custom HUD Scheme](https://github.com/Alf21/TTT2/wiki/Custom-HUD-Scheme)
+7. [Custom HUD Theme](https://github.com/Alf21/TTT2/wiki/Custom-HUD-Theme)
    - [First Steps](https://github.com/Alf21/TTT2/wiki/First-Steps)
    - [Hud Init](https://github.com/Alf21/TTT2/wiki/Init-the-HUD)
    - [Base Element](https://github.com/Alf21/TTT2/wiki/The-Base-Element)
