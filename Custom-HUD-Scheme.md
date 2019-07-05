@@ -4,3 +4,5 @@ This wiki series can be used alongside the example HUD found in [this repository
 
 ## Chapters
 1. [First Steps](https://github.com/Alf21/TTT2/wiki/First-Steps)
+2. [Hud Init](https://github.com/Alf21/TTT2/wiki/Init-the-HUD)
+3. [Base Element](https://github.com/Alf21/TTT2/wiki/The-Base-Element)
