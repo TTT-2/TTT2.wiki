@@ -29,6 +29,6 @@ STATUS:AddStatus([ply,] id)
 STATUS:AddTimedStatus([ply,] identifier, duration, showDuration)
 STATUS:RemoveStatus([ply,] id)
 ```
-`AddTimedStatus` has the cool feature that the icon is removed automatically after a short time period. Additionally it starts to flash five seconds prior to its removal. If you want the left duration to be shown on the icon, you can pass "true" as showDuration parameter. This will automatically pass the left time to the DrawInfo callback.
+`AddTimedStatus` has the cool feature that the icon is removed automatically after a short time period. Additionally it starts to flash five seconds prior to its removal. If you want the left duration to be shown on the icon, you can pass `true` as `showDuration` parameter. This will automatically pass the left time to the DrawInfo callback. However this can't be used together with the previously shown `DrawInfo` function.
 
 [[Check this addon for an example of the usage]](https://github.com/TheNickSkater/TTT-BearTrap)
