@@ -9,3 +9,6 @@ One important note is that the first part of this file name has to be the name o
 Additionally this base class should be used for functions and variables that you use over and over again in your project. Since all following elements inherit from it, they are able to use this.
 
 Check out the `octagonal_element.lua` from the octagonal HUD [here](https://github.com/TTT-2/ttt2-octagonal-hud/blob/master/lua/terrortown/gamemode/shared/hud_elements/base_elements/octagonal_element.lua). Feel free to copy the things needed for your HUD.
+
+---
+[[End of topic]]
