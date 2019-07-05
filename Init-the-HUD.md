@@ -40,3 +40,6 @@ end
 ```
 
 You can check out an example [here](https://github.com/TTT-2/ttt2-octagonal-hud/blob/master/lua/terrortown/gamemode/shared/huds/octagonal/cl_init.lua).
+
+---
+[[Continue reading in the next chapter]](https://github.com/Alf21/TTT2/wiki/The-Base-Element)
