@@ -15,13 +15,12 @@
    - [First Steps](https://github.com/Alf21/TTT2/wiki/First-Steps)
    - [Hud Init](https://github.com/Alf21/TTT2/wiki/Init-the-HUD)
    - [Base Element](https://github.com/Alf21/TTT2/wiki/The-Base-Element)
-8. MISC
+8. Misc
    - [HUD: Perks and Status](https://github.com/Alf21/TTT2/wiki/HUD:-Perks-and-Status)
-
-9. REORDER TODO
    - [HUD: Icons](https://github.com/Alf21/TTT2/wiki/Icons)
+
+9. REORDER TODO / OUTDATED
    - [Hooks](https://github.com/Alf21/TTT2/wiki/hooks)
    - [Functions](https://github.com/Alf21/TTT2/wiki/functions)
    - [ConVars](https://github.com/Alf21/TTT2/wiki/convars)
    - [Language](https://github.com/Alf21/TTT2/wiki/language)
-4. [HUD](https://github.com/Alf21/TTT2/wiki/hud)
