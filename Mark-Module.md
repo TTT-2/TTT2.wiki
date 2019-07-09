@@ -6,16 +6,16 @@ The TTT2 mark module is inspired by the classic GMOD [halo module](https://wiki.
 Adding entities will render them until the map is reloaded. Therefore you have to handle the clearing by yourself, for example on the `PlayerSpawn` hook.
 
 ```lua
-marks.Add(playerlist, color)
+marks.Add(entitylist, color)
 ```
 
-Be careful, the `playerlist` has to be a table. Therefore you have to pass the argument as `{ply}` if you only have one player to be highlighted.
+Be careful, the `entitylist` has to be a table. Therefore you have to pass the argument as `{ply}` if you only have one player to be highlighted.
 
 ## Removing Entities
 Removing works the same way as adding entities but with this function.
 
 ```lua
-marks.Remove(playerlist)
+marks.Remove(entitylist)
 ```
 
 ## Docs
