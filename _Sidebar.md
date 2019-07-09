@@ -18,6 +18,7 @@
 8. Misc
    - [HUD: Perks and Status](https://github.com/Alf21/TTT2/wiki/HUD:-Perks-and-Status)
    - [HUD: Icons](https://github.com/Alf21/TTT2/wiki/Icons)
+   - [Mark Module](https://github.com/TTT-2/TTT2/wiki/Mark-Module)
 
 9. REORDER TODO / OUTDATED
    - [Hooks](https://github.com/Alf21/TTT2/wiki/hooks)
