@@ -15,3 +15,6 @@ A: Please send us your full log. In many cases some errors are caused by previou
 
 **Q: The server does not work, there's an error with a 'TipIndex'!**<br>
 A: This problem is caused by damagelogs. There is a fixed version available [here](https://github.com/Alf21/tttdamagelogs). Check out this issue for more information: https://github.com/Alf21/TTT2/issues/331
+
+**Q: My version is outdated even though I have subscribed to it in the workshop.**<br>
+A: This is a common steam caching problem. The solution is easy. You have to delete the contents of the `garrysmod/cache/` and `steam_cache/content/4000` folder.
