@@ -18,3 +18,6 @@ A: This problem is caused by damagelogs. There is a fixed version available [her
 
 **Q: My version is outdated even though I have subscribed to it in the workshop.**<br>
 A: This is a common steam caching problem. The solution is easy. You have to delete the contents of the `garrysmod/cache/` and `steam_cache/content/4000` folder.
+
+**Q: I'm unable to open the shopeditor even tough I'm a super admin.**<br>
+A: You have to be admin since superadmin is an ULX rank. You can have both ranks at the same time though.
