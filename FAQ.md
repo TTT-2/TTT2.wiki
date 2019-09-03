@@ -1,5 +1,5 @@
 **Q: The HUD throws errors/is invisible. TTT2 is so bugged!**<br>
-A: It seems like you are using an incompatible addon on your server. We added an addonchecker that lists all incompatible addons in the serverconsole upon server start. Additionally it recommends an alternative in most cases.
+A: It seems like you are using an incompatible addon on your server. We added an addonchecker that lists all incompatible addons in the serverconsole upon server start. Additionally it recommends an alternative in most cases. [It looks like this](https://steamcommunity.com/linkfilter/?url=https://cdn.discordapp.com/attachments/495532865191411714/557222547683409931/unknown.png).
 
 **Q: I want to use "Town of Terror"/"TTT Totem". How?**<br>
 A: You can't. And you don‘t need it. TTT2 is provided with a lot of more features than TOT has.
