@@ -11,7 +11,7 @@ A: Make sure you have the damagelogs patch installed, this isn't a problem of TT
 A: TTT (and TTT2 respectively) uses the  Garrys Mod sprint feature keybind for the voicechat since vanilla TTT has no sprint by default. Switch the sprint bind in Garrys mod from shift to something else to free up this key. We might add a new bind for the voice chat at a later point, but for now it's the same as in vanilla TTT.
 
 **Q: I have an error, but it has spammed my console so I can't copy it.**<br>
-A: Please send us your full log. In many cases some errors are caused by previous errors. You can get the full log when you add `-condebug` to the GarrysMod start options in Steam. The log will be saven in `GarrysMod/garrysmod/console.log`. [[source]](https://steamcommunity.com/app/4000/discussions/1/1698293068431221842/)
+A: Please send us your full log. In many cases some errors are caused by previous errors. You can get the full log when you add `-condebug` to the GarrysMod start options in Steam. The log will be saved in `GarrysMod/garrysmod/console.log`. [[source]](https://steamcommunity.com/app/4000/discussions/1/1698293068431221842/)
 
 **Q: The server does not work, there's an error with a 'TipIndex'!**<br>
 A: This problem is caused by damagelogs. There is a fixed version available [here](https://github.com/Alf21/tttdamagelogs) (Hint: You have to download the master branch). Check out this issue for more information: https://github.com/Alf21/TTT2/issues/331
