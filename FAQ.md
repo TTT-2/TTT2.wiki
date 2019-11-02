@@ -14,10 +14,10 @@ A: TTT (and TTT2 respectively) uses the  Garrys Mod sprint feature keybind for t
 A: Please send us your full log. In many cases some errors are caused by previous errors. You can get the full log when you add `-condebug` to the GarrysMod start options in Steam. The log will be saved in `GarrysMod/garrysmod/console.log`. [[source]](https://steamcommunity.com/app/4000/discussions/1/1698293068431221842/)
 
 **Q: The server does not work, there's an error with a 'TipIndex'!**<br>
-A: This problem is caused by damagelogs. There is a fixed version available [here](https://github.com/Alf21/tttdamagelogs) (Hint: You have to download the master branch). Check out this issue for more information: https://github.com/Alf21/TTT2/issues/331
+A: This problem is caused by damagelogs. There is a fixed version available [here](https://github.com/Alf21/tttdamagelogs/releases). Check out this issue for more information: https://github.com/Alf21/TTT2/issues/331
 
 **Q: Everything works fine, but no special roles are selected!**<br>
-A: This problem might be caused by damagelogs. There is a fixed version available [here](https://github.com/Alf21/tttdamagelogs) (Hint: You have to download the master branch). The _Pointshop2 ttt role tickets plugin_ interferes also with the TTT2 role selection system and is therefore not usable.
+A: This problem might be caused by damagelogs. There is a fixed version available [here](https://github.com/Alf21/tttdamagelogs/releases). The _Pointshop2 ttt role tickets plugin_ interferes also with the TTT2 role selection system and is therefore not usable.
 
 **Q: Some ConVars in ULX do not save. What's wrong?**<br>
 This could have many reasons. First, make sure that you shut down your server in a correct way since convars are only saved on server shutdown. Secondly make sure that you don't have the convars defined in your `server.cfg` file. At last, convars defined in the [gamemode file](https://github.com/TTT-2/TTT2/blob/master/gamemodes/terrortown/terrortown.txt) are always overwritten by this file. Modify the file or defines these convars in the `server.cfg` file for now until this is reworked.
