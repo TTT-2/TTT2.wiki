@@ -19,6 +19,6 @@ marks.Remove(entitylist)
 ```
 
 ## Docs
-Check out the documentation of all functions [in the code](https://github.com/TTT-2/TTT2/blob/50ef982b57757325700e4923c9816b839ad3c4f8/lua/includes/modules/marks.lua).
+Check out the documentation of all functions [in the code](https://github.com/TTT-2/TTT2/blob/master/lua/includes/modules/marks.lua).
 
 [[Check out this addon for an example]](https://github.com/TTT-2/ttt2-advanced_spectator/blob/master/lua/autorun/client/cl_spec_handler.lua)
