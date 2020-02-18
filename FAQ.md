@@ -27,3 +27,6 @@ A: This is a common steam caching problem. The solution is easy. You have to del
 
 **Q10: I'm unable to open the shopeditor even tough I'm a super admin.**<br>
 A: You have to be admin since superadmin is an ULX rank. You can have both ranks at the same time though.
+
+**Q11: Weapon pickup only works in certain situations and only if I stand really close to the weapon**<br>
+A: This problem is caused by different weapon models for client and server. The most common cause is an outdated CS:S content pack on the client, while the server has new CS:S content mounted. The best solution is to buy CS:S.
