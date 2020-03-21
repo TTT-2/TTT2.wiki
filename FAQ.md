@@ -30,3 +30,6 @@ A: You have to be admin since superadmin is an ULX rank. You can have both ranks
 
 **Q11: Weapon pickup only works in certain situations and only if I stand really close to the weapon.**<br>
 A: This problem is caused by different weapon models for client and server. The most common cause is an outdated CS:S content pack on the client, while the server has new CS:S content mounted. The best solution is to buy CS:S.
+
+**Q12: Player models get reset at death or in other situations.**<br>
+A: This is because TTT2 has its own model system used by our roles for example. If you want to use your own system, set the convar `ttt_enforce_playermodel` to `0`.
