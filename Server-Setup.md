@@ -1,1 +1,0 @@
-Setting up a TTT2 server works in the same way as setting up a normal TTT server.
