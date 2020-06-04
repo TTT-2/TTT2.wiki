@@ -1,1 +1,0 @@
-[Check out TTT2 in the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1357204556)
