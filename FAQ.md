@@ -1,1 +1,0 @@
-Moved to: https://docs.ttt2.neoxult.de/troubleshooting/#faq
